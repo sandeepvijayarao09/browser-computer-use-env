@@ -1,0 +1,20 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev
+      - run: uv run playwright install --with-deps chromium
+      - name: unit + browser tests
+        run: uv run pytest -q
+      - name: environment validator (fails the build on any unsolvable, non-deterministic or hackable task)
+        run: uv run cu-env validate --seeds 3 --random-episodes 4 --random-max-steps 20 --workers 2 --out results/ci_validation.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation-report
+          path: results/ci_validation.json

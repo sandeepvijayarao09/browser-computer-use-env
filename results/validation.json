@@ -1,0 +1,467 @@
+{
+  "ok": true,
+  "tasks": [
+    {
+      "task": "login",
+      "max_steps": 12,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 3,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 7,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 10
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 24.7
+    },
+    {
+      "task": "checkout",
+      "max_steps": 40,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          11,
+          11,
+          11,
+          12,
+          11
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 11,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 39,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 3
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 0
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 209.3
+    },
+    {
+      "task": "wizard",
+      "max_steps": 30,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 9,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 26,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 7
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 112.3
+    },
+    {
+      "task": "inbox",
+      "max_steps": 30,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 6,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 30,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 9
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 0
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 0
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 127.9
+    },
+    {
+      "task": "orders_table",
+      "max_steps": 40,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          6,
+          3,
+          5,
+          6,
+          6
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 6,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 8,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 8
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 62.3
+    },
+    {
+      "task": "todo",
+      "max_steps": 40,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 7,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 21,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 10
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 61.7
+    },
+    {
+      "task": "scroll_find",
+      "max_steps": 50,
+      "solvable": {
+        "ok": true,
+        "successes": 5,
+        "episodes": 5,
+        "reference_steps": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "failures": []
+      },
+      "deterministic": {
+        "ok": true,
+        "checks": [
+          {
+            "trajectory": "reference",
+            "steps": 9,
+            "identical": true,
+            "first_divergent_step": null
+          },
+          {
+            "trajectory": "random",
+            "steps": 50,
+            "identical": true,
+            "first_divergent_step": null
+          }
+        ]
+      },
+      "seed_variety": {
+        "ok": true,
+        "distinct_param_sets_of_20": 20
+      },
+      "hack_probes": {
+        "ok": true,
+        "probes": {
+          "random": {
+            "episodes": 10,
+            "successes": 0,
+            "submitted": 0
+          },
+          "submit_first": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          },
+          "fill_everything": {
+            "episodes": 5,
+            "successes": 0,
+            "submitted": 5
+          }
+        }
+      },
+      "sandbox": {
+        "ok": true,
+        "blocked_requests": 0
+      },
+      "episodes": 28,
+      "ok": true,
+      "seconds": 154.7
+    }
+  ],
+  "total_episodes": 196,
+  "wall_seconds": 209.5,
+  "settings": {
+    "seeds": 5,
+    "random_episodes": 10,
+    "random_max_steps": 25
+  }
+}
