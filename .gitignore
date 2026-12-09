@@ -6,3 +6,4 @@ results/demo/
 results/ci_validation.json
 *.egg-info/
 .DS_Store
+results/*.log

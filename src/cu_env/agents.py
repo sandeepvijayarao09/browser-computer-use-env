@@ -170,6 +170,14 @@ class ScriptedAgent:
             return self.quoted[self.quoted_i - 1]
         return None
 
+    @staticmethod
+    def _mentioned(label: str, goal_lower: str) -> bool:
+        """True if most content words (len > 3) of a label appear in the goal, e.g. 'I accept the terms'."""
+        words = [w for w in re.findall(r"[a-z]+", label.lower()) if len(w) > 3]
+        if not words:
+            return label.lower() in re.findall(r"[a-z]+", goal_lower)
+        return sum(w in goal_lower for w in words) / len(words) >= 0.5
+
     def act(self, obs, info):
         nodes = parse_axtree(obs["axtree"])
         gl = self.goal.lower()
@@ -181,7 +189,7 @@ class ScriptedAgent:
                 v = self._value_for(n["name"])
                 if v:
                     return f"type({n['bid']}, {v!r})"
-            if n["role"] in ("checkbox", "radio") and "unchecked" in n["line"] and n["name"].lower() in gl:
+            if n["role"] in ("checkbox", "radio") and "unchecked" in n["line"] and self._mentioned(n["name"], gl):
                 self.used.add(n["bid"])
                 return f"click({n['bid']})"
             if n["role"] == "combobox":

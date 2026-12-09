@@ -30,6 +30,7 @@ def run_task(args) -> dict:
     task, kind, seeds, model = args
     env = BrowserEnv(task)
     eps, cost, calls = [], 0.0, 0
+    llm_issues = {"timeouts": 0, "errors": 0, "unparsed_replies": 0}
     try:
         for s in seeds:
             agent = make_agent(kind, seed=s, model=model)
@@ -37,6 +38,9 @@ def run_task(args) -> dict:
             if kind == "llm":
                 cost += agent.backend.cost_usd
                 calls += agent.backend.calls
+                llm_issues["timeouts"] += agent.backend.timeouts
+                llm_issues["errors"] += agent.backend.errors
+                llm_issues["unparsed_replies"] += agent.unparsed
             eps.append(ep)
     finally:
         env.close()
@@ -45,7 +49,7 @@ def run_task(args) -> dict:
               "errors": e["errors"][-3:], "submission": e["submission"]} for e in eps if not e["success"]]
     return {"task": task, "agent": kind, "episodes": len(eps), "successes": k, "rate": k / len(eps),
             "ci95": wilson(k, len(eps)), "mean_steps": sum(e["steps"] for e in eps) / len(eps),
-            "llm_calls": calls, "llm_cost_usd": round(cost, 4), "failures": fails}
+            "llm_calls": calls, "llm_cost_usd": round(cost, 4), "llm_issues": llm_issues, "failures": fails}
 
 
 def run_baseline(kind: str, tasks: list[str] | None = None, seeds: int = 5, seed_offset: int = 5000,

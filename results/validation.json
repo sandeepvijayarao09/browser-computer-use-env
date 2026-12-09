@@ -64,7 +64,7 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 24.7
+      "seconds": 24.9
     },
     {
       "task": "checkout",
@@ -129,7 +129,7 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 209.3
+      "seconds": 160.8
     },
     {
       "task": "wizard",
@@ -194,7 +194,7 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 112.3
+      "seconds": 109.6
     },
     {
       "task": "inbox",
@@ -259,7 +259,7 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 127.9
+      "seconds": 118.1
     },
     {
       "task": "orders_table",
@@ -324,7 +324,7 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 62.3
+      "seconds": 62.2
     },
     {
       "task": "todo",
@@ -389,7 +389,7 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 61.7
+      "seconds": 43.6
     },
     {
       "task": "scroll_find",
@@ -454,11 +454,11 @@
       },
       "episodes": 28,
       "ok": true,
-      "seconds": 154.7
+      "seconds": 87.8
     }
   ],
   "total_episodes": 196,
-  "wall_seconds": 209.5,
+  "wall_seconds": 197.5,
   "settings": {
     "seeds": 5,
     "random_episodes": 10,

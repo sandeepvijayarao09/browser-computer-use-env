@@ -1,0 +1,274 @@
+{
+  "agent": "llm",
+  "model": "haiku",
+  "tasks": [
+    {
+      "task": "login",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ],
+      "mean_steps": 3.0,
+      "llm_calls": 9,
+      "llm_cost_usd": 0.0004,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "checkout",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ],
+      "mean_steps": 23.666666666666668,
+      "llm_calls": 71,
+      "llm_cost_usd": 0.0177,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "wizard",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ],
+      "mean_steps": 9.666666666666666,
+      "llm_calls": 29,
+      "llm_cost_usd": 0.0073,
+      "llm_issues": {
+        "timeouts": 1,
+        "errors": 0,
+        "unparsed_replies": 4
+      },
+      "failures": []
+    },
+    {
+      "task": "inbox",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ],
+      "mean_steps": 21.333333333333332,
+      "llm_calls": 64,
+      "llm_cost_usd": 0.0181,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 1
+      },
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 4,
+          "truncated": false,
+          "last_actions": [
+            "click(3)",
+            "click(13)",
+            "type(15, \"619418\")",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 2,
+            "body": "619418"
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "click(138)",
+            "click(141)",
+            "click(152)",
+            "noop()",
+            "type(154, \"411538\")"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "click(152)",
+            "click(157)",
+            "click(165)",
+            "click(170)",
+            "click(178)"
+          ],
+          "errors": [],
+          "submission": null
+        }
+      ]
+    },
+    {
+      "task": "orders_table",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 1,
+      "rate": 0.3333333333333333,
+      "ci95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "mean_steps": 39.666666666666664,
+      "llm_calls": 119,
+      "llm_cost_usd": 0.051,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": [
+        {
+          "seed": 5001,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(37)",
+            "click(36)",
+            "click(37)",
+            "click(36)",
+            "click(1339)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(36)",
+            "click(37)",
+            "click(37)",
+            "click(36)",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": null
+        }
+      ]
+    },
+    {
+      "task": "todo",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ],
+      "mean_steps": 7.0,
+      "llm_calls": 21,
+      "llm_cost_usd": 0.0012,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "scroll_find",
+      "agent": "llm",
+      "episodes": 3,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ],
+      "mean_steps": 50.0,
+      "llm_calls": 150,
+      "llm_cost_usd": 0.0499,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(94)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(-900)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5001,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(-450)",
+            "scroll(450)",
+            "scroll(-900)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(-450)",
+            "scroll(450)",
+            "scroll(-900)"
+          ],
+          "errors": [],
+          "submission": null
+        }
+      ]
+    }
+  ],
+  "successes": 13,
+  "episodes": 21,
+  "rate": 0.6190476190476191,
+  "ci95": [
+    0.40878295815501514,
+    0.7924923220201749
+  ],
+  "llm_cost_usd": 0.1456,
+  "llm_calls": 463,
+  "wall_seconds": 574.4,
+  "seeds": "5000..5002"
+}

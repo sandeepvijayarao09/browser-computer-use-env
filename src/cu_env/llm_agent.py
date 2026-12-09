@@ -28,22 +28,36 @@ _ACT = re.compile(r"\b(" + "|".join(ACTION_NAMES) + r")\(.*\)")
 
 
 class ClaudeCLIBackend:
-    def __init__(self, model: str = "haiku", timeout: int = 90):
+    def __init__(self, model: str = "haiku", timeout: int = 60):
         self.model = model
         self.timeout = timeout
         self.cost_usd = 0.0
         self.calls = 0
+        self.timeouts = 0
+        self.errors = 0
 
     def __call__(self, prompt: str) -> str:
         cmd = ["claude", "-p", "--model", self.model, "--tools", "", "--system-prompt", SYSTEM,
                "--setting-sources", "", "--strict-mcp-config", "--no-session-persistence", "--output-format", "json"]
-        out = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=self.timeout)
         self.calls += 1
+        out = None
+        for _ in range(2):  # one retry on timeout; a hung call must not kill the whole baseline run
+            try:
+                out = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=self.timeout)
+                break
+            except subprocess.TimeoutExpired:
+                self.timeouts += 1
+        if out is None:
+            return ""
         try:
             data = json.loads(out.stdout)
         except ValueError:
+            self.errors += 1
             return ""
         self.cost_usd += float(data.get("total_cost_usd") or 0)
+        if data.get("is_error"):
+            self.errors += 1
+            return ""
         return str(data.get("result") or "")
 
 

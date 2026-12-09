@@ -1,0 +1,157 @@
+{
+  "agent": "reference",
+  "model": null,
+  "tasks": [
+    {
+      "task": "login",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 3.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "checkout",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 11.4,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "wizard",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 8.5,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "inbox",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 6.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "orders_table",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 3.7,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "todo",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 7.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    },
+    {
+      "task": "scroll_find",
+      "agent": "reference",
+      "episodes": 10,
+      "successes": 10,
+      "rate": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "mean_steps": 9.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "llm_issues": {
+        "timeouts": 0,
+        "errors": 0,
+        "unparsed_replies": 0
+      },
+      "failures": []
+    }
+  ],
+  "successes": 70,
+  "episodes": 70,
+  "rate": 1.0,
+  "ci95": [
+    0.9479751251327163,
+    0.9999999999999999
+  ],
+  "llm_cost_usd": 0.0,
+  "llm_calls": 0,
+  "wall_seconds": 23.6,
+  "seeds": "5000..5009"
+}

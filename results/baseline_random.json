@@ -1,0 +1,1328 @@
+{
+  "agent": "random",
+  "model": null,
+  "tasks": [
+    {
+      "task": "login",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 2.2,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(17, \"user's Express\")",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": "user's Express"
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(17, 'in the')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": "in the"
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(-450)",
+            "scroll(-450)",
+            "scroll(450)",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": "as credentials"
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, \"admin user's\")",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "admin user's",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, '12345 from')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "12345 from",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "scroll(-450)",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "",
+            "password": ""
+          }
+        }
+      ]
+    },
+    {
+      "task": "checkout",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 39.7,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(241)",
+            "click(249)",
+            "click(9)",
+            "click(271)",
+            "click(27)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5001,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(18)",
+            "click(12)",
+            "click(27)",
+            "click(15)",
+            "click(255)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(15)",
+            "click(9)",
+            "click(12)",
+            "click(12)",
+            "click(242)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5003,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(201)",
+            "click(219)",
+            "click(21)",
+            "click(18)",
+            "click(27)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5004,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(27)",
+            "click(339)",
+            "click(349)",
+            "click(12)",
+            "click(376)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5005,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(27)",
+            "click(18)",
+            "click(339)",
+            "click(349)",
+            "click(21)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5006,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(21)",
+            "click(245)",
+            "click(251)",
+            "click(18)",
+            "click(27)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5007,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(207)",
+            "click(3)",
+            "scroll(450)",
+            "click(24)",
+            "click(229)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5008,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(9)",
+            "click(24)",
+            "click(3)",
+            "click(117)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5009,
+          "steps": 37,
+          "truncated": false,
+          "last_actions": [
+            "click(24)",
+            "click(24)",
+            "click(273)",
+            "scroll(450)",
+            "click(295)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {
+              "USB Cable": 6,
+              "Headphones": 3,
+              "Backpack": 3
+            },
+            "name": "",
+            "address": "",
+            "zip": "",
+            "shipping": "Choose..."
+          }
+        }
+      ]
+    },
+    {
+      "task": "wizard",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 18.4,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 12,
+          "truncated": false,
+          "last_actions": [
+            "click(22)",
+            "click(23)",
+            "click(13)",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "",
+            "email": "the Express",
+            "plan": "Team",
+            "seats": "",
+            "annual": false,
+            "terms": false
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 15,
+          "truncated": false,
+          "last_actions": [
+            "click(13)",
+            "click(13)",
+            "scroll(450)",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [
+            "step 5: type(15, 'terms jia.moreau@example.com') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 10: type(15, 'test leave') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": {
+            "name": "",
+            "email": "",
+            "plan": "Team",
+            "seats": "",
+            "annual": false,
+            "terms": false
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "click(9)",
+            "click(13)",
+            "type(15, 'with admin')",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [
+            "step 7: type(15, 'with admin') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": {
+            "name": "",
+            "email": "",
+            "plan": "Team",
+            "seats": "",
+            "annual": true,
+            "terms": false
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "type(15, 'billing Sign')",
+            "type(15, 'accept the')",
+            "click(17)",
+            "click(18)",
+            "type(3, 'the up')"
+          ],
+          "errors": [
+            "step 26: type(15, 'billing Sign') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 27: type(15, 'accept the') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": null
+        },
+        {
+          "seed": 5004,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'Moreau 0')",
+            "scroll(-450)",
+            "scroll(450)",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [
+            "step 3: type(15, 'Moreau 0') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": {
+            "name": "",
+            "email": "monthly Sign",
+            "plan": "",
+            "seats": "",
+            "annual": false,
+            "terms": false
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "click(6)",
+            "click(9)",
+            "click(13)",
+            "click(17)"
+          ],
+          "errors": [
+            "step 10: type(15, 'seats Dana') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 16: type(15, 'Sign admin') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 20: type(15, 'Basic plan') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": null
+        },
+        {
+          "seed": 5006,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "click(6)",
+            "click(18)",
+            "click(6)",
+            "type(15, 'billing chen.lindqvist@example.com')",
+            "type(15, 'the the')"
+          ],
+          "errors": [
+            "step 12: type(15, 'billing Express') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 29: type(15, 'billing chen.lindqvist@example.com') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 30: type(15, 'the the') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": null
+        },
+        {
+          "seed": 5007,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "click(6)",
+            "click(13)",
+            "click(11)",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "",
+            "email": "",
+            "plan": "Pro",
+            "seats": "",
+            "annual": false,
+            "terms": false
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 19,
+          "truncated": false,
+          "last_actions": [
+            "click(23)",
+            "type(15, 'Nguyen up')",
+            "click(11)",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [
+            "step 10: type(15, 'Sign accept') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 16: type(15, 'Nguyen up') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": {
+            "name": "",
+            "email": "",
+            "plan": "Pro",
+            "seats": "",
+            "annual": true,
+            "terms": true
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 24,
+          "truncated": false,
+          "last_actions": [
+            "click(23)",
+            "click(13)",
+            "click(11)",
+            "click(19)",
+            "click(24)"
+          ],
+          "errors": [
+            "step 4: type(15, 'billing admin') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 6: type(15, 'leave accept') -> browser: Locator.fill: Error: Cannot type text into input[type=number]",
+            "step 16: type(15, 'yes test') -> browser: Locator.fill: Error: Cannot type text into input[type=number]"
+          ],
+          "submission": {
+            "name": "",
+            "email": "",
+            "plan": "Pro",
+            "seats": "",
+            "annual": true,
+            "terms": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "inbox",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 12.7,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 3,
+          "truncated": false,
+          "last_actions": [
+            "click(7)",
+            "click(13)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 6,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 14,
+          "truncated": false,
+          "last_actions": [
+            "click(55)",
+            "click(55)",
+            "click(55)",
+            "scroll(450)",
+            "click(58)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 6,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 10,
+          "truncated": false,
+          "last_actions": [
+            "click(31)",
+            "click(38)",
+            "click(41)",
+            "click(52)",
+            "click(55)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 1,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 3,
+          "truncated": false,
+          "last_actions": [
+            "click(7)",
+            "click(13)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 6,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "click(139)",
+            "click(138)",
+            "scroll(-450)",
+            "scroll(450)",
+            "click(148)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5005,
+          "steps": 22,
+          "truncated": false,
+          "last_actions": [
+            "click(70)",
+            "click(74)",
+            "click(84)",
+            "scroll(450)",
+            "click(87)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 2,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 24,
+          "truncated": false,
+          "last_actions": [
+            "type(86, 'current email.')",
+            "click(83)",
+            "click(94)",
+            "click(100)",
+            "click(103)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 6,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 10,
+          "truncated": false,
+          "last_actions": [
+            "click(28)",
+            "click(39)",
+            "type(41, 'the password')",
+            "type(41, 'Reply alice')",
+            "click(42)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 1,
+            "body": "Reply alice"
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 5,
+          "truncated": false,
+          "last_actions": [
+            "scroll(-450)",
+            "click(4)",
+            "click(13)",
+            "scroll(450)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 3,
+            "body": ""
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 6,
+          "truncated": false,
+          "last_actions": [
+            "click(13)",
+            "type(15, \"Nguyen's that\")",
+            "scroll(-450)",
+            "type(15, 'you. to')",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "reply_to": 5,
+            "body": "you. to"
+          }
+        }
+      ]
+    },
+    {
+      "task": "orders_table",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 8.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "click(36)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "click(36)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "click(120)",
+            "click(169)",
+            "click(198)",
+            "click(222)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": [
+              3464,
+              5188,
+              5993,
+              8366
+            ]
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 4,
+          "truncated": false,
+          "last_actions": [
+            "click(36)",
+            "click(36)",
+            "click(37)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(36)",
+            "click(1092)",
+            "click(1101)",
+            "click(36)",
+            "scroll(-450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5005,
+          "steps": 10,
+          "truncated": false,
+          "last_actions": [
+            "click(159)",
+            "click(188)",
+            "scroll(450)",
+            "click(237)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": [
+              3934,
+              4516
+            ]
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 4,
+          "truncated": false,
+          "last_actions": [
+            "click(19)",
+            "scroll(450)",
+            "click(57)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 5,
+          "truncated": false,
+          "last_actions": [
+            "scroll(-450)",
+            "click(24)",
+            "click(72)",
+            "scroll(450)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": [
+              1188,
+              4927
+            ]
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "click(34)",
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": [
+              6855
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task": "todo",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 14.5,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 6,
+          "truncated": false,
+          "last_actions": [
+            "click(2)",
+            "click(25)",
+            "click(36)",
+            "click(40)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "Water plants",
+                "done": false
+              },
+              {
+                "text": "Fix bike",
+                "done": true
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "click(11)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "File taxes",
+                "done": false
+              },
+              {
+                "text": "Pay rent",
+                "done": false
+              },
+              {
+                "text": "Email Sam",
+                "done": false
+              },
+              {
+                "text": "Read chapter 4",
+                "done": true
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(165)",
+            "click(15)",
+            "type(14, 'test done')",
+            "click(181)",
+            "click(186)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5003,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(14, \"the 'Read\")",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "Renew passport",
+                "done": false
+              },
+              {
+                "text": "Email Sam",
+                "done": false
+              },
+              {
+                "text": "Pay rent",
+                "done": false
+              },
+              {
+                "text": "Read chapter 4",
+                "done": false
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 18,
+          "truncated": false,
+          "last_actions": [
+            "type(14, 'yes delete')",
+            "click(73)",
+            "click(75)",
+            "click(81)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "Water plants",
+                "done": true
+              },
+              {
+                "text": "Order printer ink",
+                "done": true
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 4,
+          "truncated": false,
+          "last_actions": [
+            "type(14, \"admin 'Read\")",
+            "click(8)",
+            "type(14, \"12345 'Order\")",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "Book dentist",
+                "done": false
+              },
+              {
+                "text": "Order printer ink",
+                "done": false
+              },
+              {
+                "text": "Buy milk",
+                "done": true
+              },
+              {
+                "text": "Clean garage",
+                "done": false
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 19,
+          "truncated": false,
+          "last_actions": [
+            "click(57)",
+            "type(14, 'chapter Save.')",
+            "click(64)",
+            "click(66)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "Save. mark",
+                "done": false
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 11,
+          "truncated": false,
+          "last_actions": [
+            "click(39)",
+            "type(14, \"admin 'Book\")",
+            "click(43)",
+            "type(14, 'Add alice')",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": []
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 22,
+          "truncated": false,
+          "last_actions": [
+            "click(42)",
+            "type(14, \"delete 'Email\")",
+            "scroll(-450)",
+            "scroll(-450)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "'Book the",
+                "done": true
+              }
+            ]
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 21,
+          "truncated": false,
+          "last_actions": [
+            "click(51)",
+            "click(55)",
+            "type(14, \"'Call Save.\")",
+            "click(15)",
+            "click(16)"
+          ],
+          "errors": [],
+          "submission": {
+            "items": [
+              {
+                "text": "'Call Save.",
+                "done": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task": "scroll_find",
+      "agent": "random",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 50.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(124)",
+            "click(112)",
+            "click(112)",
+            "click(112)",
+            "click(118)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5001,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(52)",
+            "click(64)",
+            "click(52)",
+            "click(46)",
+            "click(46)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(4)",
+            "scroll(450)",
+            "click(43)",
+            "click(40)",
+            "click(52)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5003,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(88)",
+            "scroll(-450)",
+            "click(64)",
+            "click(61)",
+            "click(52)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5004,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(16)",
+            "click(10)",
+            "scroll(-450)",
+            "click(16)",
+            "click(13)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5005,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(109)",
+            "click(115)",
+            "click(106)",
+            "click(106)",
+            "scroll(-450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5006,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(40)",
+            "click(37)",
+            "click(43)",
+            "scroll(450)",
+            "click(67)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5007,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(61)",
+            "click(58)",
+            "click(49)",
+            "click(46)",
+            "click(70)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5008,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(70)",
+            "click(49)",
+            "click(73)",
+            "scroll(450)",
+            "click(100)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5009,
+          "steps": 50,
+          "truncated": true,
+          "last_actions": [
+            "click(112)",
+            "click(112)",
+            "click(118)",
+            "scroll(450)",
+            "click(127)"
+          ],
+          "errors": [],
+          "submission": null
+        }
+      ]
+    }
+  ],
+  "successes": 0,
+  "episodes": 70,
+  "rate": 0.0,
+  "ci95": [
+    0.0,
+    0.05202487486728348
+  ],
+  "llm_cost_usd": 0.0,
+  "llm_calls": 0,
+  "wall_seconds": 168.2,
+  "seeds": "5000..5009"
+}

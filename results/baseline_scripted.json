@@ -1,0 +1,1134 @@
+{
+  "agent": "scripted",
+  "model": null,
+  "tasks": [
+    {
+      "task": "login",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 2.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'dmitri')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "dmitri",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'dmitri')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "dmitri",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'alice')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "alice",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'grace')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "grace",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'farouk')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "farouk",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'bob')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "bob",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'farouk')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "farouk",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'erin')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "erin",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'alice')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "alice",
+            "password": ""
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 2,
+          "truncated": false,
+          "last_actions": [
+            "type(15, 'carol')",
+            "click(18)"
+          ],
+          "errors": [],
+          "submission": {
+            "username": "carol",
+            "password": ""
+          }
+        }
+      ]
+    },
+    {
+      "task": "checkout",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 7.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Mira Kowalski')",
+            "type(32, '598 Harbor Blvd')",
+            "type(34, '04516')",
+            "select(36, 'Overnight')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Mira Kowalski",
+            "address": "598 Harbor Blvd",
+            "zip": "04516",
+            "shipping": "Overnight"
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Gus Silva')",
+            "type(32, '538 Birch Way')",
+            "type(34, '75192')",
+            "select(36, 'Express')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Gus Silva",
+            "address": "538 Birch Way",
+            "zip": "75192",
+            "shipping": "Express"
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Lena Okafor')",
+            "type(32, '378 Elm Ct')",
+            "type(34, '87005')",
+            "select(36, 'Overnight')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Lena Okafor",
+            "address": "378 Elm Ct",
+            "zip": "87005",
+            "shipping": "Overnight"
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Lena Moreau')",
+            "type(32, '882 Cedar Ln')",
+            "type(34, '62546')",
+            "select(36, 'Standard')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Lena Moreau",
+            "address": "882 Cedar Ln",
+            "zip": "62546",
+            "shipping": "Standard"
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Lena Moreau')",
+            "type(32, '947 Elm Ct')",
+            "type(34, '51466')",
+            "select(36, 'Overnight')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Lena Moreau",
+            "address": "947 Elm Ct",
+            "zip": "51466",
+            "shipping": "Overnight"
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Jia Ruiz')",
+            "type(32, '846 Oak St')",
+            "type(34, '18953')",
+            "select(36, 'Standard')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Jia Ruiz",
+            "address": "846 Oak St",
+            "zip": "18953",
+            "shipping": "Standard"
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Ben Silva')",
+            "type(32, '822 Pine Rd')",
+            "type(34, '65780')",
+            "select(36, 'Standard')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Ben Silva",
+            "address": "822 Pine Rd",
+            "zip": "65780",
+            "shipping": "Standard"
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Noah Nguyen')",
+            "type(32, '844 Oak St')",
+            "type(34, '23226')",
+            "select(36, 'Express')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Noah Nguyen",
+            "address": "844 Oak St",
+            "zip": "23226",
+            "shipping": "Express"
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Mira Kowalski')",
+            "type(32, '508 Maple Ave')",
+            "type(34, '34779')",
+            "select(36, 'Standard')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Mira Kowalski",
+            "address": "508 Maple Ave",
+            "zip": "34779",
+            "shipping": "Standard"
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 7,
+          "truncated": false,
+          "last_actions": [
+            "type(30, 'Jia Kowalski')",
+            "type(32, '422 Cedar Ln')",
+            "type(34, '08330')",
+            "select(36, 'Standard')",
+            "click(37)"
+          ],
+          "errors": [],
+          "submission": {
+            "cart": {},
+            "name": "Jia Kowalski",
+            "address": "422 Cedar Ln",
+            "zip": "08330",
+            "shipping": "Standard"
+          }
+        }
+      ]
+    },
+    {
+      "task": "wizard",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 5,
+      "rate": 0.5,
+      "ci95": [
+        0.23658959361548731,
+        0.7634104063845126
+      ],
+      "mean_steps": 9.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5001,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "type(15, '29')",
+            "click(17)",
+            "click(19)",
+            "click(22)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "Jia Moreau",
+            "email": "jia.moreau@example.com",
+            "plan": "Team",
+            "seats": "29",
+            "annual": true,
+            "terms": true
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "type(15, '2')",
+            "click(17)",
+            "click(19)",
+            "click(22)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "Kofi Moreau",
+            "email": "kofi.moreau@example.com",
+            "plan": "Basic",
+            "seats": "2",
+            "annual": true,
+            "terms": true
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "type(15, '40')",
+            "click(17)",
+            "click(19)",
+            "click(22)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "Fatima Moreau",
+            "email": "fatima.moreau@example.com",
+            "plan": "Pro",
+            "seats": "40",
+            "annual": true,
+            "terms": true
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "type(15, '34')",
+            "click(17)",
+            "click(19)",
+            "click(22)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "Chen Lindqvist",
+            "email": "chen.lindqvist@example.com",
+            "plan": "Basic",
+            "seats": "34",
+            "annual": true,
+            "terms": true
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 9,
+          "truncated": false,
+          "last_actions": [
+            "type(15, '17')",
+            "click(17)",
+            "click(19)",
+            "click(22)",
+            "click(24)"
+          ],
+          "errors": [],
+          "submission": {
+            "name": "Ivan Tanaka",
+            "email": "ivan.tanaka@example.com",
+            "plan": "Team",
+            "seats": "17",
+            "annual": true,
+            "terms": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "inbox",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 30.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5001,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5003,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5004,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5005,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5006,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5007,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5008,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5009,
+          "steps": 30,
+          "truncated": true,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)"
+          ],
+          "errors": [],
+          "submission": null
+        }
+      ]
+    },
+    {
+      "task": "orders_table",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 1.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 1,
+          "truncated": false,
+          "last_actions": [
+            "click(38)"
+          ],
+          "errors": [],
+          "submission": {
+            "flagged": []
+          }
+        }
+      ]
+    },
+    {
+      "task": "todo",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 40.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(414)",
+            "click(426)",
+            "click(438)",
+            "click(450)",
+            "click(462)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5001,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(417)",
+            "click(429)",
+            "click(441)",
+            "click(453)",
+            "click(465)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5002,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(414)",
+            "click(426)",
+            "click(438)",
+            "click(450)",
+            "click(462)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5003,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(420)",
+            "click(432)",
+            "click(444)",
+            "click(456)",
+            "click(468)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5004,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(414)",
+            "click(426)",
+            "click(438)",
+            "click(450)",
+            "click(462)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5005,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(417)",
+            "click(429)",
+            "click(441)",
+            "click(453)",
+            "click(465)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5006,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(420)",
+            "click(432)",
+            "click(444)",
+            "click(456)",
+            "click(468)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5007,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(414)",
+            "click(426)",
+            "click(438)",
+            "click(450)",
+            "click(462)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5008,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(414)",
+            "click(426)",
+            "click(438)",
+            "click(450)",
+            "click(462)"
+          ],
+          "errors": [],
+          "submission": null
+        },
+        {
+          "seed": 5009,
+          "steps": 40,
+          "truncated": true,
+          "last_actions": [
+            "click(417)",
+            "click(429)",
+            "click(441)",
+            "click(453)",
+            "click(465)"
+          ],
+          "errors": [],
+          "submission": null
+        }
+      ]
+    },
+    {
+      "task": "scroll_find",
+      "agent": "scripted",
+      "episodes": 10,
+      "successes": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2775401687666166
+      ],
+      "mean_steps": 8.0,
+      "llm_calls": 0,
+      "llm_cost_usd": 0.0,
+      "failures": [
+        {
+          "seed": 5000,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5001,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5002,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5003,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5004,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5005,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5006,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5007,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5008,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        },
+        {
+          "seed": 5009,
+          "steps": 8,
+          "truncated": false,
+          "last_actions": [
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "scroll(450)",
+            "click(182)"
+          ],
+          "errors": [],
+          "submission": {
+            "sku": null
+          }
+        }
+      ]
+    }
+  ],
+  "successes": 5,
+  "episodes": 70,
+  "rate": 0.07142857142857142,
+  "ci95": [
+    0.030893761510293508,
+    0.1565561312330923
+  ],
+  "llm_cost_usd": 0.0,
+  "llm_calls": 0,
+  "wall_seconds": 149.3,
+  "seeds": "5000..5009"
+}

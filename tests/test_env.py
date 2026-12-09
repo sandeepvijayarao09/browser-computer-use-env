@@ -102,3 +102,20 @@ def test_gym_make():
     obs, _ = e.reset(seed=1)
     assert "Full name" in obs["axtree"]
     e.close()
+
+
+def _mk_login():
+    return gym.make("CuEnv/login-v0")
+
+
+def _mk_todo():
+    return gym.make("CuEnv/todo-v0")
+
+
+def test_async_vector_env():
+    venv = gym.vector.AsyncVectorEnv([_mk_login, _mk_todo])
+    obs, _ = venv.reset(seed=[0, 1])
+    assert obs["screenshot"].shape == (2, 600, 800, 3)
+    _, r, term, trunc, _ = venv.step(("noop()", "scroll(100)"))
+    assert list(r) == [0.0, 0.0] and not any(term)
+    venv.close()
