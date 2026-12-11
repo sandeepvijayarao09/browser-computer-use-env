@@ -1,4 +1,6 @@
 """Browser-backed tests (headless Chromium via Playwright)."""
+import multiprocessing as mp
+
 import gymnasium as gym
 import numpy as np
 import pytest
@@ -112,8 +114,16 @@ def _mk_todo():
     return gym.make("CuEnv/todo-v0")
 
 
-def test_async_vector_env():
-    venv = gym.vector.AsyncVectorEnv([_mk_login, _mk_todo])
+# "fork" is the Linux default start method and the one CI exercises. It used to fail with
+# TargetClosedError because the children inherited the parent's Playwright driver; the
+# `env` fixture above has already started that driver in this process, so this reproduces it.
+_CONTEXTS = [None, "spawn"] + (["fork"] if "fork" in mp.get_all_start_methods() else [])
+
+
+@pytest.mark.parametrize("context", _CONTEXTS)
+def test_async_vector_env(env, context):
+    use(env, "login").reset(seed=0)  # make sure this (parent) process holds a live driver + browser
+    venv = gym.vector.AsyncVectorEnv([_mk_login, _mk_todo], context=context)
     obs, _ = venv.reset(seed=[0, 1])
     assert obs["screenshot"].shape == (2, 600, 800, 3)
     _, r, term, trunc, _ = venv.step(("noop()", "scroll(100)"))
