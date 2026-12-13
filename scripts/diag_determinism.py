@@ -5,6 +5,10 @@ from PIL import Image
 from cu_env.env import BrowserEnv
 from cu_env.agents import ReferenceAgent, RandomAgent
 from cu_env.rollout import run_episode
+import cu_env.env as _e
+if os.environ.get("DIAG_LCD"):  # control: re-enable LCD text
+    _orig = _e._launch_args
+    _e._launch_args = lambda: [a for a in _orig() if a != "--disable-lcd-text"]
 
 out = sys.argv[1] if len(sys.argv) > 1 else "results/diag"
 os.makedirs(out, exist_ok=True)
