@@ -46,6 +46,15 @@ def test_determinism_same_seed_same_trajectory(env):
     assert a["digests"] == b["digests"]
 
 
+def test_text_is_grayscale_antialiased(env):
+    # LCD (subpixel) text leaves coloured fringes that can spill past a glyph's paint rect and survive or not
+    # depending on partial re-raster timing, which broke replay determinism on CI. The checkout page is all
+    # grays, so with grayscale text antialiasing no pixel should carry colour.
+    obs, _ = use(env, "checkout").reset(seed=0)
+    px = obs["screenshot"].astype(int)
+    assert int(((px.max(-1) - px.min(-1)) > 20).sum()) == 0
+
+
 def test_wrong_submission_terminates_with_zero(env):
     ep = run_episode(use(env, "login"), SubmitFirstAgent(), seed=0)
     assert ep["terminated"] and not ep["success"] and ep["return"] == 0.0
