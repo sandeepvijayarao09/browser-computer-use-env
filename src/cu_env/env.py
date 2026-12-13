@@ -87,7 +87,12 @@ def _stop_driver(driver, pid: int) -> None:
 
 def _launch_args() -> list[str]:
     args = ["--disable-extensions", "--disable-background-networking", "--disable-sync",
-            "--no-first-run", "--disable-gpu", "--font-render-hinting=none"]
+            "--no-first-run", "--disable-gpu", "--font-render-hinting=none",
+            # Grayscale text antialiasing only. With LCD (subpixel) text, as on Linux/X11-style font configs,
+            # a glyph's colour fringe can spill one pixel past the text's paint rect; whether that pixel survives
+            # depends on which partial re-raster happened to cover it, so the same page state could hash differently
+            # on a slow runner. Grayscale glyphs stay inside their bounds.
+            "--disable-lcd-text"]
     if sys.platform.startswith("linux"):
         # Containers and CI runners: small /dev/shm and no user namespaces for the sandbox.
         args.append("--disable-dev-shm-usage")

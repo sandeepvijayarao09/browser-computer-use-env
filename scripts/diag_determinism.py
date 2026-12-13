@@ -13,6 +13,8 @@ for task in sys.argv[2:] or ["wizard", "checkout", "login"]:
     env = BrowserEnv(task)
     for label, agent in (("reference", ReferenceAgent()), ("random", RandomAgent(seed=7))):
         ep = run_episode(env, agent, seed=0)
+        o0, _ = env.reset(seed=0); sh = o0["screenshot"].astype(int)
+        print(task, "chromatic pixels at reset:", int(((sh.max(-1) - sh.min(-1)) > 20).sum()), flush=True)
         runs = []
         for rep in range(4):
             obs, _ = env.reset(seed=0)
