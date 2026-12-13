@@ -19,9 +19,11 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import os
 import random
 import re
 import string
+import sys
 from importlib import resources
 from typing import Any
 
@@ -53,16 +55,45 @@ _INIT_JS = """
 
 
 _PW_DRIVER = None
+_PW_PID: int | None = None
 
 
 def _playwright():
-    """One Playwright driver per process; each env launches its own browser from it."""
-    global _PW_DRIVER
-    if _PW_DRIVER is None:
+    """One Playwright driver per process; each env launches its own browser from it.
+
+    The driver is keyed by PID. Under the 'fork' start method (the Linux default, used by
+    gym.vector.AsyncVectorEnv and ProcessPoolExecutor) a child inherits the parent's module
+    globals, including a driver whose pipe and event loop belong to the parent. Launching a
+    browser through that inherited handle fails with TargetClosedError, so a forked child
+    must start its own driver (and must not stop the parent's at exit).
+    """
+    global _PW_DRIVER, _PW_PID
+    pid = os.getpid()
+    if _PW_DRIVER is None or _PW_PID != pid:
         import atexit
         _PW_DRIVER = sync_playwright().start()
-        atexit.register(_PW_DRIVER.stop)
+        _PW_PID = pid
+        atexit.register(_stop_driver, _PW_DRIVER, pid)
     return _PW_DRIVER
+
+
+def _stop_driver(driver, pid: int) -> None:
+    if os.getpid() == pid:  # never tear down a driver from a process that did not start it
+        try:
+            driver.stop()
+        except Exception:  # noqa: BLE001 - best effort at interpreter exit
+            pass
+
+
+def _launch_args() -> list[str]:
+    args = ["--disable-extensions", "--disable-background-networking", "--disable-sync",
+            "--no-first-run", "--disable-gpu", "--font-render-hinting=none"]
+    if sys.platform.startswith("linux"):
+        # Containers and CI runners: small /dev/shm and no user namespaces for the sandbox.
+        args.append("--disable-dev-shm-usage")
+        if os.environ.get("CI") or os.environ.get("CU_ENV_NO_SANDBOX") or os.geteuid() == 0:
+            args.append("--no-sandbox")
+    return args
 
 
 def parse_axtree(tree: str) -> list[dict]:
@@ -102,10 +133,7 @@ class BrowserEnv(gym.Env):
     def _ensure_browser(self):
         if self._browser is None:
             self._pw = _playwright()
-            self._browser = self._pw.chromium.launch(
-                headless=self.headless,
-                args=["--disable-extensions", "--disable-background-networking", "--disable-sync",
-                      "--no-first-run", "--disable-gpu", "--font-render-hinting=none"])
+            self._browser = self._pw.chromium.launch(headless=self.headless, args=_launch_args())
 
     def _route(self, route):
         if route.request.url.startswith("http://task.local/"):
