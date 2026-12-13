@@ -9,6 +9,12 @@ jobs:
       - uses: astral-sh/setup-uv@v5
       - run: uv sync --extra dev
       - run: uv run playwright install --with-deps chromium
+      - name: TEMP determinism diagnostic
+        run: uv run python scripts/diag_determinism.py results/diag wizard checkout login
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diag
+          path: results/diag
       - name: unit + browser tests
         run: uv run pytest -q
       - name: environment validator (fails the build on any unsolvable, non-deterministic or hackable task)
